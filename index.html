@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>DocPatient Nexus</title>
+
+    <!-- RapiDoc CDN -->
+    <script src="https://unpkg.com/rapidoc/dist/rapidoc-min.js"></script>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Inter, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+
+    <rapi-doc
+      show-header="false"
+      spec-url="openapi.json"
+
+      render-style="read"
+      theme="light"
+
+      show-method-in-nav-bar="as-colored-text"
+      allow-authentication="true"
+      allow-try="true"
+      persist-auth="true"
+
+      primary-color="#005a6f"
+      nav-bg-color="#fff"
+      nav-text-color="#444"
+      nav-accent-color="#005a6f"
+
+      regular-font="Inter, sans-serif"
+      mono-font="Fira Code, monospace"
+      
+
+    >
+    <img 
+    slot="nav-logo" 
+    src="/images/logo.png" 
+
+  />
+    </rapi-doc>
+
+  </body>
+</html>
